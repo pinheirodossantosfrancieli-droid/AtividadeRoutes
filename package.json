@@ -1,0 +1,16 @@
+{
+  "name": "atividade-routes",
+  "version": "1.0.0",
+  "description": "Atividade prática de modularização de rotas com Express Router",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
